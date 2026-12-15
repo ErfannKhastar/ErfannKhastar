@@ -18,11 +18,11 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Junior Backend Developer** focused on building clean, structured REST APIs and personal finance / wallet applications. After building solid backend foundations with **Python & FastAPI**, I'm currently expanding into the **Java** ecosystem (**Maven → Spring Boot**).
+I'm a **Junior Backend Developer** focused on designing clean RESTful APIs, relational databases, and maintainable backend architectures. After building a solid foundation with **Python & FastAPI**, I'm actively expanding into the **Java** ecosystem (**Maven → Spring Boot**).
 
-- 🏗️ **Currently Building:** `Mini Wallet REST API` *(in local development)* — designing core backend architecture in **Java & Maven** as a foundation before migrating to **Spring Boot**.
-- 🎯 **Core Focus:** RESTful API design, layered architecture, relational database modeling, and clean, maintainable backend code.
-- 💡 **Domain Interest:** Personal finance trackers, expense engines, and wallet/payment backend systems.
+- 🏗️ **Currently Building:** A layered REST API in **Java & Maven** *(in local development)* to strengthen core Java fundamentals before transitioning the architecture into **Spring Boot**.
+- ⚙️ **Hands-On Experience:** JWT authentication, relational schema design & migrations (**Alembic**), automated testing (**Pytest**), containerization (**Docker**), and CI/CD pipelines (**GitHub Actions**).
+- 🎯 **Core Focus:** Writing clean, testable, and reliable backend services while growing within collaborative engineering teams.
 
 ---
 
@@ -30,10 +30,10 @@ I'm a **Junior Backend Developer** focused on building clean, structured REST AP
 
 | Project | Stack | Status | Description |
 | :--- | :--- | :---: | :--- |
-| **Mini Wallet REST API** | `Java` · `Maven` · `REST` | 🚧 *In Progress (Local)* | Wallet & transaction REST API being built as a bridge to **Spring Boot**. |
-| [**simple-expense-tracker-cli**](https://github.com/ErfannKhastar/simple-expense-tracker-cli) | `Java` · `Maven` | ✅ Completed | Object-oriented CLI expense manager focusing on clean Java fundamentals. |
-| [**cozy-cash-web-app**](https://github.com/ErfannKhastar/cozy-cash-web-app) | `Python` · `FastAPI` · `PostgreSQL` | ✅ Completed | Personal finance web application with structured API endpoints and database persistence. |
-| [**social-media-api-tutorial**](https://github.com/ErfannKhastar/social-media-api-tutorial) | `Python` · `FastAPI` · `SQLAlchemy` | ✅ Completed | Backend API covering authentication, relational models, and database migrations. |
+| **Mini Wallet REST API** | `Java` · `Maven` · `REST` | 🚧 *In Progress (Local)* | Layered RESTful service built in core Java as a bridge to **Spring Boot**. |
+| [**simple-expense-tracker-cli**](https://github.com/ErfannKhastar/simple-expense-tracker-cli) | `Java` · `Maven` | ✅ Completed | Object-oriented CLI application built to practice clean Java fundamentals. |
+| [**cozy-cash-web-app**](https://github.com/ErfannKhastar/cozy-cash-web-app) | `Python` · `FastAPI` · `PostgreSQL` | ✅ Completed | Full-featured web application with RESTful backend, auth, and persistent storage. |
+| [**social-media-api-tutorial**](https://github.com/ErfannKhastar/social-media-api-tutorial) | `Python` · `FastAPI` · `SQLAlchemy` | ✅ Completed | REST API featuring JWT authentication, Alembic migrations, Pytest, and CI/CD. |
 
 ---
 
@@ -42,9 +42,9 @@ I'm a **Junior Backend Developer** focused on building clean, structured REST AP
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Backend & Frameworks** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_(Learning)-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
+| **Backend & Testing** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_(In_Progress)-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-4B5563?style=flat-square&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) |
-| **Build & Tools** | ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+| **Build & DevOps** | ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
